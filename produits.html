@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalogue - WatchTech</title>
+<link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/banner.jpg" alt="WatchTech - Montres connectées" class="banner">
+        <nav>
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="produits.html">Catalogue</a></li>
+    <li><a href="panier.html">Panier</a></li>
+    <li><a href="commande.html">Commander</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Catalogue</h2>
+
+<section class="filters">
+    <input type="search" id="search" placeholder="Rechercher un produit...">
+    <select id="category">
+    <option value="all">Toutes les catégories</option>
+    <option value="sport">Sport</option>
+    <option value="luxe">Luxe</option>
+    <option value="classique">Classique</option>
+    <option value="bracelet">Bracelets</option>
+            </select>
+        </section>
+
+        <section class="catalogue">
+            <article class="product-card" data-category="sport">
+                <img src="images/montre.jpg" alt="WatchTech Sport X1">
+    <h3>WatchTech Sport X1</h3>
+    <p class="price">189 DT</p>
+    <p>Idéale pour le sport et le suivi de votre activité.</p>
+    <a href="produit.html?id=8">Voir le produit</a>
+    <button class="add-to-cart" data-id="1">Ajouter au panier</button>
+        </article>
+
+            <article class="product-card" data-category="sport">
+                <img src="images/montre2.jpg" alt="WatchTech Fit Pro">
+<h3>WatchTech Fit Pro</h3>
+        <p class="price">249 DT</p>
+        <p>Suivez vos performances et votre rythme cardiaque.</p>
+        <a href="produit.html?id=2">Voir le produit</a>
+        <button class="add-to-cart" data-id="2">Ajouter au panier</button>
+            </article>
+
+            <article class="product-card" data-category="luxe">
+    <img src="images/montre3.jpg" alt="WatchTech Elegance">
+    <h3>WatchTech Elegance</h3>
+    <p class="price">329 DT</p>
+    <p>Une montre élégante avec des fonctions intelligentes.</p>
+    <a href="produit.html?id=3">Voir le produit</a>
+    <button class="add-to-cart" data-id="3">Ajouter au panier</button>
+</article>
+
+<article class="product-card" data-category="classique">
+    <img src="images/montre4.jpg" alt="WatchTech Classic">
+            <h3>WatchTech Classic</h3>
+    <p class="price">219 DT</p>
+                <p>Un design classique avec notifications et suivi du sommeil.</p>
+        <a href="produit.html?id=4">Voir le produit</a>
+            <button class="add-to-cart" data-id="4">Ajouter au panier</button>
+    </article>
+
+    <article class="product-card" data-category="luxe">
+    <img src="images/montre5.jpg" alt="WatchTech Unique">
+            <h3>WatchTech Unique</h3>
+    <p class="price">449 DT</p>
+        <p>Notre modèle de marque, modéle special.</p>
+    <a href="produit.html?id=5">Voir le produit</a>
+            <button class="add-to-cart" data-id="5">Ajouter au panier</button>
+    </article>
+
+        <article class="product-card" data-category="sport">
+        <img src="images/montre6.jpg" alt="WatchTech Sport Lite">
+                <h3>WatchTech Sport Lite</h3>
+           <p class="price">129 DT</p>
+                <p>Légère et abordable, parfaite pour débuter.</p>
+         <a href="produit.html?id=6">Voir le produit</a>
+                <button class="add-to-cart" data-id="6">Ajouter au panier</button>
+    </article>
+
+ <article class="product-card" data-category="bracelet">
+           <img src="images/bracelet1.jpg" alt="Bracelet silicone">
+                <h3>Bracelet Silicone</h3>
+                <p class="price">29 DT</p>
+        <p>Bracelet de remplacement souple et résistant à l'eau.</p>
+    <a href="produit.html?id=7">Voir le produit</a>
+                <button class="add-to-cart" data-id="7">Ajouter au panier</button>
+        </article>
+        <article class="product-card" data-category="bracelet">
+                <img src="images/bracelet2.jpg" alt="Bracelet cuir">
+                <h3>Bracelet Cuir</h3>
+            <p class="price">49 DT</p>
+            <p>Bracelet de remplacement en cuir pour un style chic.</p>
+                <a href="produit.html?id=8">Voir le produit</a>
+             <button class="add-to-cart" data-id="8">Ajouter au panier</button>
+    </article>
+        </section>
+ </main>
+    <footer>
+        <p>&copy; 2026 WatchTech - Tous droits réservés</p>
+    </footer>
+</body>
+</html>
