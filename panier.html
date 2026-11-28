@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier - WatchTech</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <img src="images/banner.jpg" alt="WatchTech - Montres connectées" class="banner">
+    <nav>
+        <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="produits.html">Catalogue</a></li>
+    <li><a href="panier.html">Panier</a></li>
+        <li><a href="commande.html">Commander</a></li>
+        </ul>
+        </nav>
+    </header>
+
+    <main class="cart">
+        <h2>Votre panier</h2>
+
+        <table>
+        <thead>
+            <tr>
+        <th>Produit</th>
+        <th>Prix</th>
+<th>Quantité</th>
+<th>Sous-total</th>
+<th></th>
+        </tr>
+            </thead>
+            <tbody id="cart-body"></tbody>
+        </table>
+
+        <p class="total">Total : <span id="total">0 DT</span></p>
+        <a href="commande.html">Passer la commande</a>
+    </main>
+
+    <footer>
+ <p>&copy; 2026 WatchTech - Tous droits réservés</p>
+    </footer>
+</body>
+</html>
